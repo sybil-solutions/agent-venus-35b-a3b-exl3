@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+host/*.so
+host/*.dylib
+cubins/sm_*/
+.DS_Store
